@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Eunos</title>
+<meta name="description" content="Eunos privacy policy: zero telemetry, zero analytics, no account, no phoning home. Tracking blocked by default; sync only to your own iCloud, end-to-end encrypted.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #fbfaf6; --surface: #ffffff;
+    --fg: #161d27; --muted: #59636f; --faint: #8a94a0;
+    --line: #e8e5dc; --line-soft: #f0ede5;
+    --accent: #0a6cac; --accent-weak: #e8f1f8;
+    --radius: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1014; --surface: #151a20;
+      --fg: #eef1f5; --muted: #9aa4b2; --faint: #6b7784;
+      --line: #242b34; --line-soft: #1d232b;
+      --accent: #5cbcf2; --accent-weak: #14222e;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 22px 0 0; }
+  .brand { display: flex; align-items: center; gap: 11px; font-weight: 650; font-size: 19px; letter-spacing: -.01em; text-decoration: none; color: var(--fg); }
+  .brand img { width: 30px; height: 30px; }
+  .nav-cta { font-size: 14.5px; font-weight: 600; color: var(--fg); text-decoration: none; padding: 8px 15px; border: 1px solid var(--line); border-radius: 999px; }
+  .nav-cta:hover { border-color: var(--accent); background: var(--accent-weak); }
+
+  main { padding: clamp(32px, 6vw, 64px) 0 20px; }
+  h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.08; letter-spacing: -.035em; font-weight: 700; margin: 0 0 10px; }
+  .asof { color: var(--faint); font-size: 14px; margin: 0 0 8px; }
+  .lede { font-size: clamp(18px, 2.4vw, 21px); color: var(--muted); line-height: 1.5; margin: 0 0 40px; }
+  h2 { font-size: clamp(21px, 3vw, 27px); letter-spacing: -.02em; font-weight: 700; margin: 42px 0 12px; padding-top: 22px; border-top: 1px solid var(--line-soft); }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  p { color: var(--fg); margin: 0 0 16px; }
+  .muted { color: var(--muted); }
+  ul { margin: 0 0 16px; padding-left: 0; list-style: none; display: grid; gap: 11px; }
+  li { position: relative; padding-left: 26px; color: var(--fg); line-height: 1.55; }
+  li::before { content: ""; position: absolute; left: 4px; top: 10px; width: 7px; height: 7px; border-radius: 999px; background: var(--accent); }
+  li b { font-weight: 600; }
+  .callout { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin: 22px 0; }
+  .callout p:last-child { margin: 0; }
+  code { font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--accent-weak); color: var(--accent); padding: 1px 6px; border-radius: 6px; }
+  footer { border-top: 1px solid var(--line); padding: 30px 0 56px; margin-top: 48px; color: var(--muted); font-size: 13.5px; }
+  footer .frow { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  footer .mark { display: flex; align-items: center; gap: 9px; font-weight: 600; color: var(--fg); }
+  footer .mark img { width: 20px; height: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="/"><img src="mark.svg" alt="">Eunos</a>
+    <a class="nav-cta" href="/#get">Get the preview</a>
+  </nav>
+
+  <main>
+    <h1>Privacy</h1>
+    <p class="asof">Last updated 5 December 2026</p>
+    <p class="lede">Eunos is built on one rule: the browser works for you and no one else. It collects nothing, measures nothing, and reports nothing to us or anyone. This page says exactly what that means.</p>
+
+    <h2>What we collect</h2>
+    <p><b>Nothing.</b> Eunos has no telemetry, no analytics, no crash reporting, no advertising identifiers, and no account. There is no server that belongs to Eunos for the app to talk to. We do not know that you installed it, opened it, or what you did in it.</p>
+
+    <h2>Network traffic the app makes</h2>
+    <p>The only connections Eunos opens are ones you ask for or opt into:</p>
+    <ul>
+      <li><b>The pages you visit</b> — requests go to those sites and your chosen search engine (DuckDuckGo by default, a non-tracking search), exactly as you direct them.</li>
+      <li><b>iCloud sync — opt-in, your own account.</b> If you turn on sync, your data is end-to-end encrypted and stored only in <i>your</i> iCloud (via Apple's CloudKit). It never passes through any server of ours; we cannot read it.</li>
+      <li><b>Content-filter updates — opt-in.</b> If enabled, Eunos periodically fetches public tracker/ad block lists. These requests go to the list providers and carry no identifier for you.</li>
+    </ul>
+    <p class="muted">Private and temporary browsing never touches disk and never syncs.</p>
+
+    <h2>How Eunos protects you by default</h2>
+    <ul>
+      <li><b>Trackers and fingerprinting blocked</b> on every page; each tab shows what it stopped.</li>
+      <li><b>Tracking parameters stripped</b> from links before they load, and bounce-tracking and link-decoration defeated.</li>
+      <li><b>Everything partitioned per profile</b> — storage, cookies and caches are isolated, so cross-site tracking is off by default.</li>
+      <li><b>No data sent to any third party</b> — including AI providers — unless you explicitly opt in for that one use.</li>
+    </ul>
+
+    <h2>What we store</h2>
+    <p>Your history, tabs, bookmarks, pinned tabs and settings live <b>on your device</b> (and, if you enable sync, in your own encrypted iCloud). We have no copy and no access.</p>
+
+    <h2>Things outside the app worth knowing</h2>
+    <div class="callout">
+      <p><b>Downloading Eunos.</b> Early-access builds are hosted on GitHub. When you download a build, GitHub — not Eunos — can see your IP address and download counts, as it does for any file it serves. We do not receive this.</p>
+      <p style="margin-top:14px"><b>TestFlight (iPhone beta).</b> The iOS beta is distributed through Apple's TestFlight. Apple may collect install and crash data per Apple's own terms, with your consent as a tester. That is Apple's channel, not Eunos — the app itself still sends nothing.</p>
+    </div>
+
+    <h2>Children</h2>
+    <p>Eunos is a general-purpose browser and is not directed at children. Because it collects no personal data, it gathers nothing from anyone, regardless of age.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the date above changes with it. The direction never will: less data, never more.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="mailto:privacy@eunos.app">privacy@eunos.app</a>.</p>
+  </main>
+
+  <footer>
+    <div class="frow">
+      <span class="mark"><img src="mark.svg" alt="">Eunos</span>
+      <span>Built on WebKit · Based on Search by Office Commun (MIT)</span>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
